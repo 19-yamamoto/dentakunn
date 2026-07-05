@@ -27,6 +27,15 @@ function clearResult() {
   operator = null;
 }
 
+function applyPercent() {
+  let currentValue = parseFloat(result.value);
+  if (operand1 !== null && (operator === '+' || operator === '-')) {
+    result.value = operand1 * currentValue / 100;
+  } else {
+    result.value = currentValue / 100;
+  }
+}
+
 function calculateResult() {
   let operand2 = parseFloat(result.value);
   let res = null;
